@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.30413.136
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CleanObjBin", "CleanObjBin\CleanObjBin.csproj", "{8065385C-B7A0-4DBE-930C-194F15FE7F73}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8065385C-B7A0-4DBE-930C-194F15FE7F73}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8065385C-B7A0-4DBE-930C-194F15FE7F73}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8065385C-B7A0-4DBE-930C-194F15FE7F73}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8065385C-B7A0-4DBE-930C-194F15FE7F73}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {69B51E2B-DCAA-41FF-8AC8-28E8CA067F1C}
+	EndGlobalSection
+EndGlobal
